@@ -7231,8 +7231,12 @@
 "tieu_de_en": "ECG Blog #555 — Too Irregular for VT?",
 "nhan": "#555",
 "slug": "case-555",
-"trang_thai": "dang",
+"trang_thai": "xong",
 "ngay_dang": "2026-11-25",
-"giu_luc": 1795996812
+"tieu_de_vi": "ECG Blog #555 — Quá không đều để là VT?",
+"tu_khoa": "nhịp nhanh QRS rộng, wide complex tachycardia, WCT không đều, irregular WCT, rung nhĩ đáp ứng thất nhanh, AFib with rapid ventricular response, nhịp nhanh thất, VT, VT không đều, irregular VT, dẫn truyền lệch hướng, aberrant conduction, sốc điện chuyển nhịp đồng bộ, synchronized cardioversion, phân mảnh QRS, QRS fragmentation, RBBB/LAHB, hoạt động khởi kích, triggered activity, WPW",
+"ngay": "2026-11-30",
+"kb": 4358,
+"kho": "case-ecg-2"
 }
 ]
